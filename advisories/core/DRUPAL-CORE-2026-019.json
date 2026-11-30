@@ -1,7 +1,7 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CORE-2026-019",
-  "modified": "2026-11-25T18:02:06.000Z",
+  "modified": "2026-11-30T20:34:55.000Z",
   "published": "2026-11-25T17:04:39.000Z",
   "aliases": [
     "CVE-2026-136716"
@@ -92,6 +92,12 @@
       "name": "James Sherwin (very_random_man)",
       "contact": [
         "https://www.drupal.org/u/very_random_man"
+      ]
+    },
+    {
+      "name": "Joey Stanford (nv0n)",
+      "contact": [
+        "https://www.drupal.org/u/nv0n"
       ]
     },
     {
