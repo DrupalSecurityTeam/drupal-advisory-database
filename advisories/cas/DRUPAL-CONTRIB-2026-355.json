@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-355",
+  "modified": "2026-12-02T17:42:42.000Z",
+  "published": "2026-12-02T17:35:58.000Z",
+  "aliases": [
+    "CVE-2026-142409"
+  ],
+  "details": "This module enables authentication via a separate CAS (Central Authentication System) server.\n\nThis module doesn't sufficiently prevent users from editing their Drupal password and/or email using API services like JSON:API.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/cas"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.3.3"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<2.3.3"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.0.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=3.0.0 <3.0.2"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1.0"
+            },
+            {
+              "fixed": "3.1.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=3.1.0 <3.1.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<2.3.3 || >=3.0.0 <3.0.2 || >=3.1.0 <3.1.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-355"
+    }
+  ],
+  "credits": [
+    {
+      "name": "tuutti",
+      "contact": [
+        "https://www.drupal.org/u/tuutti"
+      ]
+    }
+  ]
+}

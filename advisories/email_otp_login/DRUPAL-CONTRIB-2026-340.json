@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-340",
+  "modified": "2026-12-02T17:13:36.000Z",
+  "published": "2026-12-02T17:13:36.000Z",
+  "aliases": [
+    "CVE-2026-142163"
+  ],
+  "details": "This module provides login via a one-time code sent by e-mail, as an alternative to password-based authentication.\n\nThe module does not sufficiently restrict the number or rate of attempts to validate a one-time login code. An anonymous user who knows (or can guess) a victim's e-mail address can repeatedly submit login code guesses until one succeeds, allowing them to log in as that user, including an administrator.\n\nThis vulnerability is mitigated by the fact that an attacker needs to know the victim's registered e-mail address.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/email_otp_login"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.8"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.0.8"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.0.8"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-340"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Marcus Johansson (marcus_johansson)",
+      "contact": [
+        "https://www.drupal.org/u/marcus_johansson"
+      ]
+    }
+  ]
+}

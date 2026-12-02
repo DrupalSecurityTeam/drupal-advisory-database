@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-364",
+  "modified": "2026-12-02T17:59:46.000Z",
+  "published": "2026-12-02T17:59:46.000Z",
+  "aliases": [
+    "CVE-2026-142418"
+  ],
+  "details": "This module provides additional authentication security for Drupal user accounts.\n\nThe module has an access bypass vulnerability. This may allow an attacker to obtain the user's TOTP secret and bypass the second authentication factor.\n\nThis is mitigated by the fact that the attacker must already know or be able to guess the victim's valid password.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/miniorange_2fa"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.5.3"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<5.5.3"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<5.5.3"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-364"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Drew Webber (mcdruid)",
+      "contact": [
+        "https://www.drupal.org/u/mcdruid"
+      ]
+    }
+  ]
+}

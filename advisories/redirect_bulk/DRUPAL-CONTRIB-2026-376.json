@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-376",
+  "modified": "2026-12-02T18:16:53.000Z",
+  "published": "2026-12-02T18:16:53.000Z",
+  "aliases": [
+    "CVE-2026-142430"
+  ],
+  "details": "The Redirect Bulk module allows administrators to create multiple URL redirects.\n\nThe module does not properly escape node titles in autocomplete suggestions, which could allow an attacker to execute JavaScript in an administrator's browser when a matching node appears in the suggestions. This can lead to cross-site scripting (XSS).\n\nThis vulnerability is mitigated by the fact that an attacker must have permission to create published content.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/redirect_bulk"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.5"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.0.5"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.0.5"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-376"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Conrad Lara (cmlara)",
+      "contact": [
+        "https://www.drupal.org/u/cmlara"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-356",
+  "modified": "2026-12-02T17:37:13.000Z",
+  "published": "2026-12-02T17:37:13.000Z",
+  "aliases": [
+    "CVE-2026-142410"
+  ],
+  "details": "This module provides single sign-on capability for your Drupal site by implementing the [CAS protocol](https://www.apereo.org/programs/software/cas).\n\nThe module doesn't sufficiently check the module settings when allowing user login and password reset via JSON user routes.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/cas"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.3.3"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<2.3.3"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.0.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=3.0.0 <3.0.2"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1.0"
+            },
+            {
+              "fixed": "3.1.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=3.1.0 <3.1.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<2.3.3 || >=3.0.0 <3.0.2 || >=3.1.0 <3.1.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-356"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Tim de Jong (tim_dj)",
+      "contact": [
+        "https://www.drupal.org/u/tim_dj"
+      ]
+    }
+  ]
+}

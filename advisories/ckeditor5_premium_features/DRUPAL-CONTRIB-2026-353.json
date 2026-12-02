@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-353",
+  "modified": "2026-12-02T17:32:07.000Z",
+  "published": "2026-12-02T17:32:07.000Z",
+  "aliases": [
+    "CVE-2026-142407"
+  ],
+  "details": "The CKEditor Premium Features module provides Drupal editor integration for the official CKEditor 5 Premium plugins. It includes an Import from Word sub-module as well as support for Drupal core media.\n\nThe Import from Word feature is not protected against cross-site request forgery (CSRF). An attacker could trick a user who has permission to create media into creating malicious files without their knowledge.\n\nThis vulnerability is mitigated by the fact that Import from Word sub-module must be enabled, with its *Enable uploading images as a Drupal Media* option turned on for at least one text format. This option is disabled by default.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/ckeditor5_premium_features"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.8"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.8.8"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.8.8"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-353"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Pierre Rudloff (prudloff)",
+      "contact": [
+        "https://www.drupal.org/u/prudloff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-344",
+  "modified": "2026-12-02T17:19:47.000Z",
+  "published": "2026-12-02T17:15:23.000Z",
+  "aliases": [
+    "CVE-2026-142396"
+  ],
+  "details": "This module enables you to test and debug outgoing emails and prevent mails from being send.\n\nIn certain cases the module does not sufficiently sanitize emails, which can lead to a cross-site scripting (XSS) vulnerability.\n\nThis vulnerability is mitigated by the fact that in order for it to be exploitable, the configuration option *Send mail to dashboard* must be enabled.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/mail_safety"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.1.1"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<2.1.1"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.0"
+            },
+            {
+              "fixed": "2.2.1"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=2.2.0 <2.2.1"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<2.1.1 || >=2.2.0 <2.2.1"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-344"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Brian Willows (hsjbrianwillows)",
+      "contact": [
+        "https://www.drupal.org/u/hsjbrianwillows"
+      ]
+    }
+  ]
+}

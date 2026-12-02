@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-348",
+  "modified": "2026-12-02T17:25:34.000Z",
+  "published": "2026-12-02T17:25:34.000Z",
+  "aliases": [
+    "CVE-2026-142402"
+  ],
+  "details": "This module organizes media entities into a directory structure. It provides a media browser for selecting, uploading, and managing media.\n\nThe module doesn't sufficiently protect several of its routes against cross-site request forgery (CSRF). An attacker could trick a user with the relevant permissions into performing actions without their knowledge.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/media_directories"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.0.1"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<3.0.1"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<3.0.1"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-348"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Adam Zambrzycki (zambrey)",
+      "contact": [
+        "https://www.drupal.org/u/zambrey"
+      ]
+    },
+    {
+      "name": "Pierre Rudloff (prudloff)",
+      "contact": [
+        "https://www.drupal.org/u/prudloff"
+      ]
+    },
+    {
+      "name": "Roald Nel (roaldnel)",
+      "contact": [
+        "https://www.drupal.org/u/roaldnel"
+      ]
+    }
+  ]
+}

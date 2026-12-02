@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-345",
+  "modified": "2026-12-02T17:20:48.000Z",
+  "published": "2026-12-02T17:20:48.000Z",
+  "aliases": [
+    "CVE-2026-142399"
+  ],
+  "details": "This module lets users log in to Drupal through an external OpenID Connect provider.\n\nThe module does not consistently enforce password-reset restrictions for accounts connected to an external provider. Under certain circumstances, a user can obtain a one-time login link and authenticate without completing the external provider\u2019s authentication process.\n\nThis vulnerability is mitigated by the requirement that an attacker must have access to the target account\u2019s email.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/openid_connect"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.7.0"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.7.0"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.7.0"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-345"
+    }
+  ],
+  "credits": [
+    {
+      "name": "tuutti",
+      "contact": [
+        "https://www.drupal.org/u/tuutti"
+      ]
+    }
+  ]
+}
