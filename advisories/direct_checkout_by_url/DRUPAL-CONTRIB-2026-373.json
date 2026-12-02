@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-373",
+  "modified": "2026-12-02T18:13:19.000Z",
+  "published": "2026-12-02T18:13:19.000Z",
+  "aliases": [
+    "CVE-2026-142427"
+  ],
+  "details": "This module enables you to send customers directly to checkout with one or more products in their cart, using a URL that lists the products and their quantities.\n\nThe module doesn't sufficiently validate the product quantities given in the URL. An attacker can use this to change the total of their own order, and complete checkout paying less than the store's price for the products.\n\nThis vulnerability is mitigated by the fact that an attacker must have a role with the permission *Use direct checkout*.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/direct_checkout_by_url"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.6.0"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.6.0"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.6.0"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-373"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Rodel Duterte (rduterte)",
+      "contact": [
+        "https://www.drupal.org/u/rduterte"
+      ]
+    }
+  ]
+}

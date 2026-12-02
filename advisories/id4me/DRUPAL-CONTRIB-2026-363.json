@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-363",
+  "modified": "2026-12-02T17:48:02.000Z",
+  "published": "2026-12-02T17:48:02.000Z",
+  "aliases": [
+    "CVE-2026-142417"
+  ],
+  "details": "This module enables you to log into Drupal using an ID4me identity.\n\nThe module doesn't sufficiently distinguish external identity identifiers when the database uses case- or accent-insensitive comparisons. This may allow an attacker to log in as another Drupal user.\n\nThis vulnerability is mitigated by the fact that an attacker must control an accepted external identity whose issuer and subject compare equal to an existing account\u2019s identifiers under the database collation.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/id4me"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.3"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<2.0.3"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<2.0.3"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-363"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Stefan Auditor (sanduhrs)",
+      "contact": [
+        "https://www.drupal.org/u/sanduhrs"
+      ]
+    }
+  ]
+}

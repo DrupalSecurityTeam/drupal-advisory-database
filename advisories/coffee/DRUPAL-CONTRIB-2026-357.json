@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-357",
+  "modified": "2026-12-02T17:38:07.000Z",
+  "published": "2026-12-02T17:38:07.000Z",
+  "aliases": [
+    "CVE-2026-142411"
+  ],
+  "details": "The Coffee module helps you to navigate through the Drupal administration menus with a shortcut popup.\n\nThe module doesn't sufficiently escape menu URLs when displaying them in the popup, which can lead to a cross-site scripting (XSS) vulnerability.\n\nThis vulnerability is mitigated by the fact that an attacker must have a role with the permission *Administer menus and menu links*.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/coffee"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.5.0"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.5.0"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "fixed": "2.0.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=2.0.0 <2.0.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.5.0 || >=2.0.0 <2.0.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-357"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Joshua Sedler (grevil)",
+      "contact": [
+        "https://www.drupal.org/u/grevil"
+      ]
+    }
+  ]
+}

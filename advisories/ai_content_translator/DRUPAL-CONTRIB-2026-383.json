@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-383",
+  "modified": "2026-12-02T18:29:56.000Z",
+  "published": "2026-12-02T18:29:56.000Z",
+  "aliases": [
+    "CVE-2026-142517"
+  ],
+  "details": "This module lets editors translate content with an AI service.\n\nThe module doesn't sufficiently check access to the content it translates. The module can also change interface translations without the *Translate interface text* permission. Furthermore, a user with the *Translate content with AI* permission can start translations of content they are not allowed to view or translate. That content is sent to the configured AI service and the translation is saved on the site.\n\nThis vulnerability is mitigated by the fact that an attacker must have a role with the permission *Translate content with AI*.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/ai_content_translator"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.0.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.0.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-383"
+    }
+  ],
+  "credits": [
+    {
+      "name": "mouhamed rayen mansouri (w0nd3r)",
+      "contact": [
+        "https://www.drupal.org/u/w0nd3r"
+      ]
+    }
+  ]
+}

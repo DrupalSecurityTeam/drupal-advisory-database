@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-359",
+  "modified": "2026-12-02T17:41:18.000Z",
+  "published": "2026-12-02T17:41:18.000Z",
+  "aliases": [
+    "CVE-2026-142413"
+  ],
+  "details": "This module provides an administrative form for exporting the site database as a compressed SQL dump.\n\nThe module did not sufficiently restrict access to the generated database dump file, and its optional sanitization option did not remove all of the sensitive data it claimed to remove.\n\nThis vulnerability is mitigated by the fact that an attacker needs to obtain the name of the generated export file, and that a site administrator must have already generated an export using the module.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/db_export_ui"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.6"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.0.6"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.0.6"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-359"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Ahmad Khalil (ahmad-khalil-imagex)",
+      "contact": [
+        "https://www.drupal.org/u/ahmad-khalil-imagex"
+      ]
+    }
+  ]
+}

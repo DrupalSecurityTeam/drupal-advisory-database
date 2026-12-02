@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-372",
+  "modified": "2026-12-02T18:12:21.000Z",
+  "published": "2026-12-02T18:12:21.000Z",
+  "aliases": [
+    "CVE-2026-142426"
+  ],
+  "details": "This module allows site builders to hide the text format help and guidelines. In the past, the module also allowed site owners to restrict the text formats used by a text field (a feature that has since been moved to Drupal core).\n\nIn certain conditions, the module allows regular editors to access text formats that were not allowed for a certain field, potentially leading to malicious content.\n\nThis vulnerability is mitigated by the fact only sites which installed the module in previous versions are affacted. A fresh 3.x install is not vulnerable.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/allowed_formats"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.0.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<3.0.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<3.0.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-372"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Rodel Duterte (rduterte)",
+      "contact": [
+        "https://www.drupal.org/u/rduterte"
+      ]
+    }
+  ]
+}
