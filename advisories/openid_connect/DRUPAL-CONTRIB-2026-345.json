@@ -1,7 +1,7 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CONTRIB-2026-345",
-  "modified": "2026-12-02T17:20:48.000Z",
+  "modified": "2026-12-02T19:46:34.000Z",
   "published": "2026-12-02T17:20:48.000Z",
   "aliases": [
     "CVE-2026-142399"
@@ -42,6 +42,12 @@
     }
   ],
   "credits": [
+    {
+      "name": "Tim de Jong (tim_dj)",
+      "contact": [
+        "https://www.drupal.org/u/tim_dj"
+      ]
+    },
     {
       "name": "tuutti",
       "contact": [
