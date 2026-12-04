@@ -1,9 +1,11 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CONTRIB-2026-374",
-  "modified": "2026-12-02T18:14:10.000Z",
+  "modified": "2026-12-04T22:37:38.000Z",
   "published": "2026-12-02T18:14:10.000Z",
-  "aliases": [],
+  "aliases": [
+    "CVE-2026-142428"
+  ],
   "details": "This module integrates the Symfony `ExpressionLanguage` component with the [ECA](/project/eca) module, providing a condition that evaluates an expression containing tokens.\n\nThe module does not sufficiently sanitize token values used in expressions. An attacker able to control the value of such a token can alter how the condition is evaluated, bypassing the logic of the ECA model that relies on it.\n\nThis vulnerability is mitigated by the fact that a site administrator must have configured an ECA model using the *Expression Language Condition* with a token whose value can be set by an untrusted user.",
   "affected": [
     {
