@@ -1,9 +1,11 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CONTRIB-2026-368",
-  "modified": "2026-12-02T18:05:24.000Z",
+  "modified": "2026-12-04T22:37:59.000Z",
   "published": "2026-12-02T18:05:24.000Z",
-  "aliases": [],
+  "aliases": [
+    "CVE-2026-142422"
+  ],
   "details": "This module enables the creation of reusable section templates for the Drupal core Layout Builder module.\n\nThe module doesn't sufficiently sanitize the template label when it is displayed.\n\nThis vulnerability is mitigated by the fact that an attacker must have a role with the permission *Add section library templates*.",
   "affected": [
     {

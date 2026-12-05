@@ -1,9 +1,11 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CONTRIB-2026-366",
-  "modified": "2026-12-02T18:02:30.000Z",
+  "modified": "2026-12-04T22:39:00.000Z",
   "published": "2026-12-02T18:02:30.000Z",
-  "aliases": [],
+  "aliases": [
+    "CVE-2026-142420"
+  ],
   "details": "The module enables authentication via the OpenID Connect (oAuth2) protocol.\n\nThe module doesn't sufficiently restrict access to generate a password reset link. As a result, users may be able to reset their passwords and log in without using the authentication provider.",
   "affected": [
     {
