@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0389",
+  "modified": "2026-12-09T17:08:06.000Z",
+  "published": "2026-12-09T17:08:06.000Z",
+  "aliases": [
+    "CVE-2026-148962"
+  ],
+  "details": "This module allows content to be augmented through connections with external services, such as AI providers. It also provides configurable actions that store the service's response in fields on the content.\n\nThe module doesn't check whether the user running an action may use the text format configured for its output leading to a cross-site scripting vulnerability.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/augmentor"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.5"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.1.5"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.0"
+            },
+            {
+              "fixed": "1.2.4"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=1.2.0 <1.2.4"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.1.5 || >=1.2.0 <1.2.4"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0389"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Ggoodstudy (StarSeasecLab) (ggoodstudy)",
+      "contact": [
+        "https://www.drupal.org/u/ggoodstudy"
+      ]
+    },
+    {
+      "name": "Whippet (VenusTech ADLab) (whippet)",
+      "contact": [
+        "https://www.drupal.org/u/whippet"
+      ]
+    }
+  ]
+}

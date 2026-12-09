@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0411",
+  "modified": "2026-12-09T18:02:59.000Z",
+  "published": "2026-12-09T17:51:48.000Z",
+  "aliases": [
+    "CVE-2026-148984"
+  ],
+  "details": "The Webform module enables site builders to create forms and collect submissions. The Webform Attachments sub-module allows site owners to collect and download attachments from form submissions.\n\nThe module does not sufficiently restrict how certain generated attachments are served, resulting in a cross-site scripting vulnerability. A user who can create or edit a webform can embed a script in an attachment, which will be executed when a user with access to the form's submissions opens the attachment.\n\nThis vulnerability is mitigated by the fact that the attacker needs permission to create or edit a webform, and the Webform Attachment sub-module must be enabled.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/webform"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.13"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<6.2.13"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.3.0"
+            },
+            {
+              "fixed": "6.3.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=6.3.0 <6.3.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<6.2.13 || >=6.3.0 <6.3.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0411"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Aung Khant (0xsrff)",
+      "contact": [
+        "https://www.drupal.org/u/0xsrff"
+      ]
+    },
+    {
+      "name": "Marcus Johansson (marcus_johansson)",
+      "contact": [
+        "https://www.drupal.org/u/marcus_johansson"
+      ]
+    }
+  ]
+}

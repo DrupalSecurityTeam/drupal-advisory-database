@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0407",
+  "modified": "2026-12-09T18:01:58.000Z",
+  "published": "2026-12-09T17:48:18.000Z",
+  "aliases": [
+    "CVE-2026-148980"
+  ],
+  "details": "The Webform module enables site builders to create forms and collect submissions. The Webform Cards submodule provides the a Card element to support multistep client-side forms.\n\nThe module does not sufficiently validate the HTML tag used for a card title. A user who can create or edit a webform can save a value that causes a stored cross-site scripting (XSS) vulnerability when visitors or administrators view the affected form.\n\nThis vulnerability is mitigated by the fact that the attacker must have permission to create or edit webforms, and the Webform Cards sub-module must be enabled.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/webform"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.13"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<6.2.13"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.3.0"
+            },
+            {
+              "fixed": "6.3.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=6.3.0 <6.3.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<6.2.13 || >=6.3.0 <6.3.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0407"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Marcus Johansson (marcus_johansson)",
+      "contact": [
+        "https://www.drupal.org/u/marcus_johansson"
+      ]
+    }
+  ]
+}

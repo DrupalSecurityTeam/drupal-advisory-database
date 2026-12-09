@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0391",
+  "modified": "2026-12-09T17:10:05.000Z",
+  "published": "2026-12-09T17:10:05.000Z",
+  "aliases": [
+    "CVE-2026-148964"
+  ],
+  "details": "This module enables you to print any Drupal entity or view as a PDF.\n\nThe module doesn't sufficiently confirm access to content before saving it to PDF, leading to an information disclosure vulnerability.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/entity_print"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.21.0"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<2.21.0"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<2.21.0"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0391"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Marcus Johansson (marcus_johansson)",
+      "contact": [
+        "https://www.drupal.org/u/marcus_johansson"
+      ]
+    },
+    {
+      "name": "Tim de Jong (tim_dj)",
+      "contact": [
+        "https://www.drupal.org/u/tim_dj"
+      ]
+    }
+  ]
+}

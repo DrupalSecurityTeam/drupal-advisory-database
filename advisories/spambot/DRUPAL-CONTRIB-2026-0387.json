@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0387",
+  "modified": "2026-12-09T17:05:54.000Z",
+  "published": "2026-12-09T17:05:54.000Z",
+  "aliases": [
+    "CVE-2026-148960"
+  ],
+  "details": "The Spambot module protects user registration and webforms against known spammers by checking the e-mail address, username and IP address against the Stop Forum Spam online database.\n\nThe module did not safely handle API responses, which could lead to remote code execution via PHP object injection.\n\nThis vulnerability is mitigated by the fact that the attacker must be able to tamper with an API response.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/spambot"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.5.0"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.5.0"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.5.0"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0387"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Joshua Sedler (grevil)",
+      "contact": [
+        "https://www.drupal.org/u/grevil"
+      ]
+    }
+  ]
+}

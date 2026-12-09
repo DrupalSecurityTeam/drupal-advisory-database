@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0409",
+  "modified": "2026-12-09T18:02:35.000Z",
+  "published": "2026-12-09T17:49:59.000Z",
+  "aliases": [
+    "CVE-2026-148982"
+  ],
+  "details": "The Webform module enables site builders to create forms and collect submissions.\n\nThe module does not sufficiently restrict custom properties on certain sub-elements. A user who can create and edit their own webforms can add JavaScript that runs when other users view an affected webform.\n\nCustom integrations that extend the `WebformMultiple` element may also be affected if they rely on inaccessible child fields or server-only values. Sites using such integrations should review them.\n\nThis vulnerability is mitigated by the fact that an attacker must have permission to create or edit a webform.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/webform"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.13"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<6.2.13"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.3.0"
+            },
+            {
+              "fixed": "6.3.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=6.3.0 <6.3.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<6.2.13 || >=6.3.0 <6.3.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0409"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Marcus Johansson (marcus_johansson)",
+      "contact": [
+        "https://www.drupal.org/u/marcus_johansson"
+      ]
+    }
+  ]
+}
