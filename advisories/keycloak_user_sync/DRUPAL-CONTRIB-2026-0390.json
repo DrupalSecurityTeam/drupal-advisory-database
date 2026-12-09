@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0390",
+  "modified": "2026-12-09T17:09:11.000Z",
+  "published": "2026-12-09T17:09:11.000Z",
+  "aliases": [
+    "CVE-2026-148963"
+  ],
+  "details": "This module creates, updates or deletes the Keycloak account of a Drupal user when the user is created, saved, or deleted.\n\nThe module doesn't sufficiently verify that a Keycloak account belongs to the Drupal account. This can lead to the takeover or deletion of Keycloak accounts that belong to other people.\n\nThis vulnerability is mitigated by the fact that an attacker must be able to create or rename a Drupal user with a username of their choice (for example, through visitor registration), and must know or guess the username of a Keycloak account that has no Drupal user of the same name.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/keycloak_user_sync"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.14"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.0.14"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.0.14"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0390"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Daniel Pernold (daniel.pernold)",
+      "contact": [
+        "https://www.drupal.org/u/danielpernold"
+      ]
+    }
+  ]
+}

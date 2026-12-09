@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0388",
+  "modified": "2026-12-09T17:06:46.000Z",
+  "published": "2026-12-09T17:06:46.000Z",
+  "aliases": [
+    "CVE-2026-148961"
+  ],
+  "details": "This module allows content to be augmented through connections with external services, such as AI providers. It also provides configurable actions that run an augmentor on content, for example in bulk from a view.\n\nThe module doesn't sufficiently check access when these actions run. A user who can use a view offering one of these actions can run it on content they aren't allowed to edit.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/augmentor"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.5"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.1.5"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.0"
+            },
+            {
+              "fixed": "1.2.4"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=1.2.0 <1.2.4"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.1.5 || >=1.2.0 <1.2.4"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0388"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Ggoodstudy (StarSeasecLab) (ggoodstudy)",
+      "contact": [
+        "https://www.drupal.org/u/ggoodstudy"
+      ]
+    },
+    {
+      "name": "Whippet (VenusTech ADLab) (whippet)",
+      "contact": [
+        "https://www.drupal.org/u/whippet"
+      ]
+    }
+  ]
+}

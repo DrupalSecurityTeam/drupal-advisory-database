@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0397",
+  "modified": "2026-12-09T17:59:55.000Z",
+  "published": "2026-12-09T17:38:31.000Z",
+  "aliases": [
+    "CVE-2026-148970"
+  ],
+  "details": "This is a followup to [SA-CONTRIB-2026-175](https://www.drupal.org/sa-contrib-2026-175).\n\nThe Webform module enables site builders to create forms and collect submissions.\n\nSome custom formats on composite elements do not sufficiently sanitize submitted data before it is rendered. A user who can submit an affected webform may cause submitted data to be evaluated as template code when the submission is displayed. Depending on the site configuration and enabled modules, this may lead to information disclosure, stored cross-site scripting, or remote code execution.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/webform"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.13"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<6.2.13"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.3.0"
+            },
+            {
+              "fixed": "6.3.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=6.3.0 <6.3.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<6.2.13 || >=6.3.0 <6.3.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0397"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Whippet (VenusTech ADLab) (whippet)",
+      "contact": [
+        "https://www.drupal.org/u/whippet"
+      ]
+    },
+    {
+      "name": "deva 0x (deva0x)",
+      "contact": [
+        "https://www.drupal.org/u/deva0x"
+      ]
+    }
+  ]
+}

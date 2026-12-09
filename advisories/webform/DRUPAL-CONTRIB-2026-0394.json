@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0394",
+  "modified": "2026-12-09T17:59:23.000Z",
+  "published": "2026-12-09T17:35:27.000Z",
+  "aliases": [
+    "CVE-2026-148967"
+  ],
+  "details": "The Webform module enables site builders to create forms and collect submissions. The Webform Attachments sub-module allows site owners to collect and download attachments from form submissions.\n\nThe module does not sufficiently validate some file attachment elements when exporting results. A user who can manage a webform and export its results may be able to include files from the server in that export. Depending on the files included, confidential site information may be disclosed.\n\nThis vulnerability is mitigated by the fact that an attacker must have access to create or edit a webform and obtain its results export, and the Webform Attachments sub-module must be enabled.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/webform"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.13"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<6.2.13"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.3.0"
+            },
+            {
+              "fixed": "6.3.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=6.3.0 <6.3.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<6.2.13 || >=6.3.0 <6.3.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0394"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Marcus Johansson (marcus_johansson)",
+      "contact": [
+        "https://www.drupal.org/u/marcus_johansson"
+      ]
+    },
+    {
+      "name": "coffeemakr",
+      "contact": [
+        "https://www.drupal.org/u/coffeemakr"
+      ]
+    }
+  ]
+}

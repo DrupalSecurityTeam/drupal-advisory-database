@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0398",
+  "modified": "2026-12-09T18:00:03.000Z",
+  "published": "2026-12-09T17:39:53.000Z",
+  "aliases": [
+    "CVE-2026-148971"
+  ],
+  "details": "The Webform module enables site builders to create forms and collect submissions.\n\nIn certain configurations, a user who can edit a webform can change advanced options on an existing Remote Post handler. This can cause submissions to be sent to an unintended destination and may allow data to be written to a file on the server.\n\nThis vulnerability is mitigated by the fact that a Remote Post handler must already be configured on a webform, and the attacker must have permission to edit that webform.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/webform"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.13"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<6.2.13"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.3.0"
+            },
+            {
+              "fixed": "6.3.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=6.3.0 <6.3.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<6.2.13 || >=6.3.0 <6.3.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0398"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Marcus Johansson (marcus_johansson)",
+      "contact": [
+        "https://www.drupal.org/u/marcus_johansson"
+      ]
+    },
+    {
+      "name": "Tim de Jong (tim_dj)",
+      "contact": [
+        "https://www.drupal.org/u/tim_dj"
+      ]
+    }
+  ]
+}
