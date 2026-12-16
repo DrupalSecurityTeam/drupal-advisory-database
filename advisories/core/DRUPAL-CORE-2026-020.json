@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CORE-2026-020",
+  "modified": "2026-12-16T18:45:59.000Z",
+  "published": "2026-12-16T18:32:08.000Z",
+  "aliases": [
+    "CVE-2026-154269"
+  ],
+  "details": "The Drupal core JSON:API module generates an API server that implements the JSON:API specification, allowing Drupal data to be accessed over web services.\n\nThe module doesn\u2019t sufficiently check access to restricted data and values. Sites without the JSON:API module installed are not vulnerable. Sites that cannot update immediately may choose to uninstall the JSON:API module until they are able to update.\n\nSites that use another web services module (such as GraphQL) should ensure they install the latest security updates for those modules as well.\n\n**This issue is being exploited in the wild.**\n\n*Discovered by Anthropic's OSS Scanner, as vulnerabilities ANT-2026-A0G3R7C7, ANT-2026-5W3IZJDE, and ANT-2026-6Q59KHDW.*\n\n#### Drupal Steward information:\n\nDrupal Steward blocks **some but not all** known attack vectors for this vulnerability. Sites should still plan to upgrade immediately since sensitive data may be exposed even for sites with Drupal Steward.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "drupal/core"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.6.24"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<10.6.24"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.0"
+            },
+            {
+              "fixed": "11.4.15"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=11.0.0 <11.4.15"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.5.0"
+            },
+            {
+              "fixed": "11.5.1"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=11.5.0 <11.5.1"
+          }
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.0.0"
+            },
+            {
+              "fixed": "12.0.1"
+            }
+          ],
+          "database_specific": {
+            "constraint": ">=12.0.0 <12.0.1"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<10.6.24 || >=11.0.0 <11.4.15 || >=11.5.0 <11.5.1 || >=12.0.0 <12.0.1"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-core-2026-020"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Alejandro Pacheco (alepacheco)",
+      "contact": [
+        "https://www.drupal.org/u/alepacheco"
+      ]
+    },
+    {
+      "name": "Amandeep Singh (amangrover90)",
+      "contact": [
+        "https://www.drupal.org/u/amangrover90"
+      ]
+    },
+    {
+      "name": "David Sarkisyan (srkyn)",
+      "contact": [
+        "https://www.drupal.org/u/srkyn"
+      ]
+    },
+    {
+      "name": "Drew Webber (mcdruid)",
+      "contact": [
+        "https://www.drupal.org/u/mcdruid"
+      ]
+    },
+    {
+      "name": "Kris Olafson (kolafson)",
+      "contact": [
+        "https://www.drupal.org/u/kolafson"
+      ]
+    },
+    {
+      "name": "Lee Rowlands (larowlan)",
+      "contact": [
+        "https://www.drupal.org/u/larowlan"
+      ]
+    },
+    {
+      "name": "Sander  (sander wemagine)",
+      "contact": [
+        "https://www.drupal.org/u/sander-wemagine"
+      ]
+    },
+    {
+      "name": "Whippet (VenusTech ADLab) (whippet)",
+      "contact": [
+        "https://www.drupal.org/u/whippet"
+      ]
+    },
+    {
+      "name": "rhovland",
+      "contact": [
+        "https://www.drupal.org/u/rhovland"
+      ]
+    },
+    {
+      "name": "stilwel song (stilwel)",
+      "contact": [
+        "https://www.drupal.org/u/stilwel"
+      ]
+    }
+  ]
+}

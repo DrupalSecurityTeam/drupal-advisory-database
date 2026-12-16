@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0417",
+  "modified": "2026-12-16T18:47:31.000Z",
+  "published": "2026-12-16T18:47:31.000Z",
+  "aliases": [
+    "CVE-2026-154272"
+  ],
+  "details": "The JSON:API Resources module makes it possible to define custom JSON:API routes.\n\nThe module doesn't sufficiently check access under some circumstances, which can lead to an information disclosure vulnerability.\n\nThis vulnerability is mitigated by the fact that the module provides no affected routes on its own. Only sites with custom code that builds a resource using the module's sorting or filtering helpers are affected.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/jsonapi_resources"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.10.0"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.10.0"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.10.0"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0417"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Drew Webber (mcdruid)",
+      "contact": [
+        "https://www.drupal.org/u/mcdruid"
+      ]
+    }
+  ]
+}
