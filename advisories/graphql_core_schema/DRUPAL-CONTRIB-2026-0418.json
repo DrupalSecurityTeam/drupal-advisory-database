@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0418",
+  "modified": "2026-12-16T18:48:07.000Z",
+  "published": "2026-12-16T18:48:07.000Z",
+  "aliases": [
+    "CVE-2026-154273"
+  ],
+  "details": "This module provides a configurable GraphQL schema generator for Drupal entities and fields, along with optional schema extensions such as entity queries.\n\nThe module doesn't sufficiently check access on entity reference fields, leading to an information disclosure that may disclose sensitive data.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/graphql_core_schema"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.32"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<1.0.32"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<1.0.32"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0418"
+    }
+  ],
+  "credits": [
+    {
+      "name": "stilwel song (stilwel)",
+      "contact": [
+        "https://www.drupal.org/u/stilwel"
+      ]
+    }
+  ]
+}

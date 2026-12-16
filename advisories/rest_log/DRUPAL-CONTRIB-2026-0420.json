@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.7.0",
+  "id": "DRUPAL-CONTRIB-2026-0420",
+  "modified": "2026-12-16T18:48:56.000Z",
+  "published": "2026-12-16T18:48:56.000Z",
+  "aliases": [
+    "CVE-2026-154275"
+  ],
+  "details": "This module enables you to log REST API requests and responses.\n\nThe module doesn't sufficiently sanitise sensitive headers. It may log access tokens when used in combination with modules that use access tokens in REST requests such as [Key Auth](https://www.drupal.org/project/key_auth). This can lead to access escalation when an attacker can re-use tokens obtained through the logs.\n\nThis vulnerability is mitigated by the fact that an attacker must have a role with the permission *Access rest log list* and the site is using a module which uses headers for authentication tokens.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist:https://packages.drupal.org/8",
+        "name": "drupal/rest_log"
+      },
+      "severity": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.3.2"
+            }
+          ],
+          "database_specific": {
+            "constraint": "<2.3.2"
+          }
+        }
+      ],
+      "database_specific": {
+        "affected_versions": "<2.3.2"
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://www.drupal.org/sa-contrib-2026-0420"
+    }
+  ],
+  "credits": [
+    {
+      "name": "Sander  (sander wemagine)",
+      "contact": [
+        "https://www.drupal.org/u/sander-wemagine"
+      ]
+    }
+  ]
+}
