@@ -1,7 +1,7 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CORE-2026-020",
-  "modified": "2026-12-16T18:45:59.000Z",
+  "modified": "2026-12-16T19:07:49.000Z",
   "published": "2026-12-16T18:32:08.000Z",
   "aliases": [
     "CVE-2026-154269"
@@ -121,27 +121,9 @@
       ]
     },
     {
-      "name": "Sander  (sander wemagine)",
-      "contact": [
-        "https://www.drupal.org/u/sander-wemagine"
-      ]
-    },
-    {
       "name": "Whippet (VenusTech ADLab) (whippet)",
       "contact": [
         "https://www.drupal.org/u/whippet"
-      ]
-    },
-    {
-      "name": "rhovland",
-      "contact": [
-        "https://www.drupal.org/u/rhovland"
-      ]
-    },
-    {
-      "name": "stilwel song (stilwel)",
-      "contact": [
-        "https://www.drupal.org/u/stilwel"
       ]
     }
   ]
