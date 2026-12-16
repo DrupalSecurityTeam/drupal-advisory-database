@@ -1,12 +1,12 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CONTRIB-2026-0419",
-  "modified": "2026-12-16T19:19:05.000Z",
+  "modified": "2026-12-16T21:07:51.000Z",
   "published": "2026-12-16T18:48:37.000Z",
   "aliases": [
     "CVE-2026-154274"
   ],
-  "details": "This module enables you to use simple key-based authentication.\n\nThe module doesn't sufficiently restrict access to view keys when an entity is requested in a serialized format.",
+  "details": "This module enables you to use simple key-based authentication.\n\nThe module doesn't sufficiently restrict access to view keys when an entity is requested in a serialized format.\n\nSites should check their logs for any secret data that may have been exposed, and if so, consider [rotating any secrets or API keys that are stored in site content or configuration](https://www.drupal.org/docs/administering-a-drupal-site/security-in-drupal/securing-authentication-credentials-oops-api-key-exposed-now-what).",
   "affected": [
     {
       "package": {
