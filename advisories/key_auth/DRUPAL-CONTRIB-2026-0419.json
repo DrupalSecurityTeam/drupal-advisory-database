@@ -1,7 +1,7 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CONTRIB-2026-0419",
-  "modified": "2026-12-16T18:48:37.000Z",
+  "modified": "2026-12-16T19:19:05.000Z",
   "published": "2026-12-16T18:48:37.000Z",
   "aliases": [
     "CVE-2026-154274"
@@ -46,6 +46,12 @@
       "name": "Drew Webber (mcdruid)",
       "contact": [
         "https://www.drupal.org/u/mcdruid"
+      ]
+    },
+    {
+      "name": "Tim de Jong (tim_dj)",
+      "contact": [
+        "https://www.drupal.org/u/tim_dj"
       ]
     }
   ]
