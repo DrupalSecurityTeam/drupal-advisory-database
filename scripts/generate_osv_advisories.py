@@ -404,6 +404,10 @@ def unix_timestamp_to_rfc3339(unix: int) -> str:
   return datetime.fromtimestamp(int(unix), tz=UTC).strftime('%Y-%m-%dT%H:%M:%S.000Z')
 
 
+def normalize_drupal_org_url(url: str) -> str:
+  return url.replace('classic.drupal.org', 'www.drupal.org')
+
+
 def build_osv_advisory(
   osv_id: str,
   sa_advisory: drupal.Advisory,
@@ -473,7 +477,9 @@ def build_osv_advisory(
         },
       }
     ],
-    'references': [{'type': 'WEB', 'url': sa_advisory['url']}],
+    'references': [
+      {'type': 'WEB', 'url': normalize_drupal_org_url(sa_advisory['url'])}
+    ],
     'credits': get_credits_from_sa(sa_advisory['field_sa_reported_by']),
   }
 
