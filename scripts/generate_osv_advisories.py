@@ -575,7 +575,7 @@ def generate_osv_advisories() -> None:
 
       if advisory_filepath not in generated_advisories:
         os.remove(advisory_filepath)
-        print(text_is.warning(f'removed #{advisory_filepath}'))
+        print(text_is.warning(f'removed {advisory_filepath}'))
 
 
 if __name__ == '__main__':
