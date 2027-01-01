@@ -1,7 +1,7 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CONTRIB-2026-062",
-  "modified": "2026-06-24T18:46:12.000Z",
+  "modified": "2026-12-30T22:57:42.000Z",
   "published": "2026-06-24T18:46:12.000Z",
   "aliases": [
     "CVE-2026-13242"
@@ -46,6 +46,12 @@
       "name": "Michael Maturi (michaelmaturi)",
       "contact": [
         "https://www.drupal.org/u/michaelmaturi"
+      ]
+    },
+    {
+      "name": "cydave",
+      "contact": [
+        "https://www.drupal.org/u/cydave"
       ]
     }
   ]
