@@ -1,7 +1,7 @@
 {
   "schema_version": "1.7.0",
   "id": "DRUPAL-CONTRIB-2026-0421",
-  "modified": "2026-12-16T19:09:46.000Z",
+  "modified": "2027-01-01T00:18:15.000Z",
   "published": "2026-12-16T19:09:46.000Z",
   "aliases": [
     "CVE-2026-154276"
@@ -46,6 +46,12 @@
       "name": "Angie Byron (webchick)",
       "contact": [
         "https://www.drupal.org/u/webchick"
+      ]
+    },
+    {
+      "name": "Bj\u00f6rn Brala (bbrala)",
+      "contact": [
+        "https://www.drupal.org/u/bbrala"
       ]
     }
   ]
